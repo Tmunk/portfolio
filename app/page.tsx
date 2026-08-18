@@ -8,16 +8,6 @@ export default function Home() {
         <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">
           Thomas Munk
         </h1>
-        <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-          I build real, deployed software with AI-assisted engineering — not
-          mockups, not coming-soon pages.
-        </p>
-        <p className="mt-3 text-zinc-500 dark:text-zinc-500">
-          Everything below is solo-built and shipped with Claude Code using a
-          six-agent pipeline — Master Controller, Dev Team, QA1, Pipeman,
-          GroundTruth — that gates every sprint on a passing code audit and a
-          live test against the real deploy.
-        </p>
       </header>
 
       <main className="flex-1">
