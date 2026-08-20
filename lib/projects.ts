@@ -9,14 +9,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Story Bank",
-    description:
-      "A tagged, searchable repository of behavioral (STAR-format) interview stories. Replaces scattered notes with a real, filterable browse view, built to prep faster during an active job search.",
-    liveUrl: "https://story-bank-xi.vercel.app",
-    status: "live",
-    accessNote: "Password-protected single-user tool. The live link shows the real login gate.",
-  },
-  {
     name: "Session Analyzer Web",
     description:
       "Browser-based tutoring session report analyzer, runs entirely client-side (stlite/Pyodide) so uploaded files never leave the browser.",
@@ -43,5 +35,13 @@ export const projects: Project[] = [
       "Browser-based tool for cleaning up messy CSV exports. Pick which columns to keep, reorder them, and download a clean version.",
     liveUrl: "https://tmunk.github.io/quadc-csv-tool/",
     status: "live",
+  },
+  {
+    name: "Story Bank",
+    description:
+      "A tagged, searchable repository of behavioral (STAR-format) interview stories. Replaces scattered notes with a real, filterable browse view, built to prep faster during an active job search.",
+    liveUrl: "https://story-bank-xi.vercel.app",
+    status: "live",
+    accessNote: "Password-protected single-user tool. The live link shows the real login gate.",
   },
 ];
