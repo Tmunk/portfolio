@@ -46,7 +46,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           </a>
         ) : (
           <span className="text-sm text-zinc-500 dark:text-zinc-500">
-            Not deployed yet — added once it ships.
+            Not deployed yet. Added once it ships.
           </span>
         )}
         {project.accessNote && (

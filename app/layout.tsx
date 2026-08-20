@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Thomas Munk — Projects",
+  title: "Thomas Munk | Projects",
   description:
     "Real, deployed software projects built solo with Claude Code.",
 };
