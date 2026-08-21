@@ -9,7 +9,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Session Analyzer Web",
+    name: "Session Analyzer",
     description:
       "Browser-based tutoring session report analyzer, runs entirely client-side (stlite/Pyodide) so uploaded files never leave the browser.",
     liveUrl: "https://session-analyzer-web.vercel.app",
